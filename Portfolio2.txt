@@ -1,0 +1,38 @@
+🛡️ Technical Portfolio: Systems & Security
+ OperationsCandidate: Akshun Jacksun  
+Specialization: Network Security, System Administration & Hardware Lifecycle Management  
+🏗️ Core Technical Projects
+Project 1: Hardwired Network Isolation & Local Storage Architecture (The "Iron Lung" Vault)
+	Objective: Architected and deployed a dedicated, high-speed wired storage server environment to isolate and protect critical media data from wireless interference and potential network eavesdropping.
+Infrastructure Deployment: Engineered a dedicated local machine (AJ) to serve as an isolated data repository (Iron Lung).
+Wired Pipeline Engineering: Bypassed Wi-Fi latency and security vulnerabilities by implementing a direct physical Gigabit Ethernet pipeline through a central gateway switch (Hidden Gem).
+Storage Configuration: Managed local mass storage nodes utilizing non-restrictive local file systems (exFAT/FAT32) to optimize read/write throughput across internal network assets.
+Network Security Hardening: Evaluated and troubleshot classic local networking bottlenecks, configuring Windows Network Profile parameters (Public vs. Private transitions), Advanced Sharing Permissions (SMB protocol gates), and custom Windows Defender Firewall application-level exceptions.
+Project 2: Custom Firmware Open-Source Reconnaissance Node (The "Nosey Gazer" Deployment)
+	Objective: Repurposed consumer hardware into an autonomous, edge-computing security surveillance node running open-source modified firmware to allow granular control over local data streams.
+Firmware Customization: Upgraded factory camera devices to custom open-source ecosystem firmware (yi-hack Allwinner v2, version 0.3.6), completely disabling forced manufacturer cloud synchronization dependencies (DISABLE_CLOUD=yes).
+Configuration File Injection: Directly manipulated the core boot configuration layout (yi-hack.cfg) via MicroSD to manually inject custom network parameters and script triggers.
+FTP Pipeline Engineering: Configured an automated internal file transfer pipeline utilizing Internet Information Services (IIS) Manager. Reconfigured network bindings to "All Unassigned" to safely listen to active wired Ethernet lines.
+Traffic Troubleshooting: Evaluated and adjusted data transfer parameters, ensuring alignment between Passive (PASV) and Active FTP modes to safely navigate inbound stateful firewall inspection blocks.
+Project 3: Hardware Security & Firmware Modification
+	Objective: Conducted a multi-stage hardware and firmware audit of a laptop motherboard to bypass factory security restrictions.
+Write-Protection (WP) Analysis: Audited a Quanta BUH Chromebook motherboard to locate the hardware-level Write-Protect mechanism.  
+Firmware Logic Override: Executed software-based security overrides using Linux-based flashrom and crossystem utilities to manipulate security flags.  
+Physical Layer Modification: Physically located the Winbond W25Q64 BIOS chip and isolated the Pull-Up Resistor (R163) serving as the hardware-strapping bridge for the BIOS security gate. Successfully altered the physical component to transition the device into a "Developer Mode" BIOS state.  
+Project 4: Network Security, Performance & Privacy Hardening (The "Sentry" Node)
+	Objective: Deployed a dedicated Raspberry Pi-based security appliance ("Sentry") running Pi-hole to act as a network-wide DNS sinkhole and telemetry mitigation node.  
+VPN Tunnel Integration: Configured and synchronized a Mullvad VPN environment with local network sharing, ensuring encrypted outbound traffic without losing local device visibility.  
+Telemetry Mitigation: Identified and blocked high-frequency telemetry pings from major vendors (Mozilla, Microsoft, Asus) to minimize the network's external digital footprint.  
+Terminal Optimization: Diagnosed and resolved SSH latency by modifying sshd_config parameters (UseDNS no, IPQoS 0x00), creating a high-performance, real-time remote command-line interface.  
+System Auditing & Power Management: Used PADD v4.1.0 and journalctl for real-time system monitoring and log auditing. Diagnosed CPU throttling issues using vcgencmd, identifying a physical power delivery error and restoring the processor to full clock speeds.  
+🛠️ Technical Skill 
+Inventory Category Competencies & Tools 
+Operating Systems Windows 10/11 Pro Administration, Debian 12 (Bookworm), ChromeOS Developer Mode, Linux Kernel Management  
+Networking & Protocols 
+TCP/IP, Ethernet Architecture, SMB File Sharing, FTP/SFTP (IIS Server), SSH, DNS-over-HTTPS, DHCP management, Split-tunneling VPNs  Security & AnalysisInbound/Outbound Traffic Isolation, Network Profiling, Access Control Lists (ACLs), Firewall Exception Management, Hardware Write-Protection Overrides  
+Tools & Software
+Pi-hole, PADD, Journalctl, Vcgencmd, Flashrom, Crossystem, IIS Manager, Wireshark, Linux CLI  Hardware MechanicsRaspberry Pi single-board computers, MicroSD configuration injection, Device firmware deployment, SMD component identification & modification  
+📜 Professional Certifications & Education 
+Google Cybersecurity Professional Certificate (Coursera)Core Competencies: Linux command line, SQL querying, Python scripting, Wireshark packet analysis, SIEM log management, and Incident Response playbook implementation.
+High School Graduate – Prioritized Field of Study: English Literature & Effective Communication.
+Transferable Value: Advanced documentation skills, analytical writing, and the ability to articulate technical data into clean, actionable reports for team members or stakeholders
